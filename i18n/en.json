@@ -41,6 +41,7 @@
   "exp.title": "Professional Experience",
   "exp.fulltime": "Full-time",
   "exp.internship": "Internship",
+  "exp.contractor": "Contractor",
   "exp.southwest.desc": "Architecting and delivering scalable cloud-native, DevOps, and agentic AI solutions on AWS in my current engineering role at Southwest.",
 
   "certs.title": "Certifications & Education",
