@@ -14,7 +14,7 @@
 
   "about.title": "About Me",
   "about.intro": "I am a <a href='https://computing.njit.edu/student-clubsorganizations' target='_blank'>NJIT</a> and <a href='https://sasn.rutgers.edu/academics-admissions/academic-departments/mathematics-computer-science' target='_blank'>Rutgers University</a> Alumni with a passion for architecting cloud-native solutions and building full-stack applications.",
-  "about.desc": "As an AI & Cloud Engineer at Southwest with 4+ years of experience, I specialize in building agentic AI applications, RAG systems, and scalable AWS architectures.",
+  "about.desc": "As an AI DevOps Cloud Engineer at Southwest with 4+ years of experience, I specialize in building agentic AI applications, RAG systems, and scalable AWS architectures.",
   "about.skill1": "RAG & Self-Learning Systems with S3 Vector Embeddings",
   "about.skill2": "AI Agents & AgentCore Applications",
   "about.skill3": "AWS Cloud Architecture (Bedrock, Lambda, API Gateway, DynamoDB)",
@@ -26,7 +26,7 @@
   "profile.title": "Professional Profile",
   "profile.education.label": "Education:",
   "profile.role.label": "Current Role:",
-  "profile.role.value": "AI & Cloud Engineer at Southwest",
+  "profile.role.value": "AI DevOps Cloud Engineer at Southwest",
   "profile.spec.label": "Specialization:",
   "profile.certs.label": "Certifications:",
   "profile.langs.label": "Languages:",
@@ -41,7 +41,7 @@
   "exp.title": "Professional Experience",
   "exp.fulltime": "Full-time",
   "exp.internship": "Internship",
-  "exp.southwest.desc": "Architecting and delivering scalable cloud-native and agentic AI solutions on AWS in my current engineering role at Southwest.",
+  "exp.southwest.desc": "Architecting and delivering scalable cloud-native, DevOps, and agentic AI solutions on AWS in my current engineering role at Southwest.",
 
   "certs.title": "Certifications & Education",
   "certs.aws": "AWS Certifications",
@@ -77,6 +77,7 @@
   "projects.cost.desc": "Automated Python solution to detect and alert AWS account owners of cost anomalies within 24 hours, integrated with Cloudability.",
 
   "svc.owner": "Owner of Clienta AI",
+  "svc.visit": "Visit clientaai.com ↗",
   "svc.hero.title": "AI-Powered Solutions for Your Business",
   "svc.hero.subtitle": "Smart CRM, inventory management, and workflow automation built for small businesses",
   "svc.crm.badge": "CRM AI System",
@@ -148,6 +149,7 @@
   "contact.form.btn": "Send Message",
   "contact.info.title": "Contact Information",
   "contact.info.location": "Based in USA & European Union",
+  "contact.info.email.masked": "Via contact form",
   "contact.connect": "Connect with me",
 
   "footer.top": "Back to top"
