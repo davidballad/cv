@@ -182,11 +182,37 @@
         pane.classList.toggle("is-active", pane.getAttribute("data-pane") === id);
       });
 
+      var activeTabBtn = null;
       panel.querySelectorAll(".channel-tab-btn").forEach(function (btn) {
         var active = btn.getAttribute("data-open-channel") === id;
         btn.classList.toggle("is-active", active);
         btn.setAttribute("aria-selected", String(active));
+        if (active) activeTabBtn = btn;
       });
+
+      function centerActiveTab(smooth) {
+        if (!activeTabBtn || !activeTabBtn.parentElement) return;
+        var tabStrip = activeTabBtn.parentElement;
+        var stripRect = tabStrip.getBoundingClientRect();
+        var btnRect = activeTabBtn.getBoundingClientRect();
+        var targetLeft =
+          tabStrip.scrollLeft + (btnRect.left - stripRect.left) - (stripRect.width - btnRect.width) / 2;
+        var prefersReduced =
+          window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        tabStrip.scrollTo({
+          left: Math.max(0, targetLeft),
+          behavior: smooth && !prefersReduced ? "smooth" : "auto"
+        });
+      }
+
+      if (activeTabBtn && activeTabBtn.parentElement) {
+        requestAnimationFrame(function () {
+          centerActiveTab(true);
+        });
+        setTimeout(function () {
+          centerActiveTab(false);
+        }, 250);
+      }
 
       document.querySelectorAll(".vhs-nav [data-open-channel]").forEach(function (btn) {
         btn.classList.toggle("is-active", btn.getAttribute("data-open-channel") === id);
