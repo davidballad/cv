@@ -14,7 +14,7 @@
 
   "about.title": "Chi Sono",
   "about.intro": "Sono un laureato di <a href='https://computing.njit.edu/student-clubsorganizations' target='_blank'>NJIT</a> e <a href='https://sasn.rutgers.edu/academics-admissions/academic-departments/mathematics-computer-science' target='_blank'>Rutgers University</a> con la passione per architetture cloud-native e applicazioni full-stack.",
-  "about.desc": "Come Ingegnere AI & Cloud presso Evernorth/Cigna con oltre 4 anni di esperienza, mi specializzo in applicazioni AI agentiche, sistemi RAG e architetture scalabili su AWS.",
+  "about.desc": "Come Ingegnere AI & Cloud presso Southwest con oltre 4 anni di esperienza, mi specializzo in applicazioni AI agentiche, sistemi RAG e architetture scalabili su AWS.",
   "about.skill1": "RAG e Sistemi di Auto-Apprendimento con Embedding S3 Vector",
   "about.skill2": "Agenti AI e Applicazioni AgentCore",
   "about.skill3": "Architettura Cloud AWS (Bedrock, Lambda, API Gateway, DynamoDB)",
@@ -26,7 +26,7 @@
   "profile.title": "Profilo Professionale",
   "profile.education.label": "Istruzione:",
   "profile.role.label": "Ruolo Attuale:",
-  "profile.role.value": "Ingegnere AI & Cloud presso Evernorth/Cigna",
+  "profile.role.value": "Ingegnere AI & Cloud presso Southwest",
   "profile.spec.label": "Specializzazione:",
   "profile.certs.label": "Certificazioni:",
   "profile.langs.label": "Lingue:",
@@ -41,6 +41,7 @@
   "exp.title": "Esperienza Professionale",
   "exp.fulltime": "Tempo pieno",
   "exp.internship": "Stage",
+  "exp.southwest.desc": "Progettazione e sviluppo di soluzioni cloud-native e IA agentica scalabili su AWS nel mio ruolo attuale presso Southwest.",
 
   "certs.title": "Certificazioni & Istruzione",
   "certs.aws": "Certificazioni AWS",
@@ -75,6 +76,7 @@
   "projects.cost.title": "Allarme Anomalie di Costo AWS",
   "projects.cost.desc": "Soluzione automatizzata in Python per rilevare e segnalare anomalie di costo AWS ai proprietari degli account entro 24 ore, integrata con Cloudability.",
 
+  "svc.owner": "Proprietario di Clienta AI",
   "svc.hero.title": "Soluzioni AI per il Tuo Business",
   "svc.hero.subtitle": "CRM intelligente, gestione inventario e automazione dei flussi di lavoro per piccole imprese",
   "svc.crm.badge": "Sistema CRM AI",
