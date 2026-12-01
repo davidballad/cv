@@ -3,160 +3,127 @@
   <head>
     <meta charset="utf-8">
     <meta name="author" content="David Balladares">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#111111">
     <meta name="description" content="David Balladares - Contact">
     <meta name="keywords" content="David Balladares, Contact, Cloud Engineer">
     <title>David Balladares | Contact</title>
     <link rel="shortcut icon" href="images/favicon.ico">
-    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Pixelify+Sans:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+      try { if (localStorage.getItem("bw") === "1") document.documentElement.classList.add("bw"); } catch (e) {}
+    </script>
   </head>
-  <body>
-    <!-- Navigation Bar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
-      <div class="container">
-        <a href="index.html" title="David Home Page" class="navbar-brand">
-          <img class="frontpage" width="auto" height="40px" src="images/ce-travel.jpg" alt="David's Home Page">
-          <span class="ml-2 font-weight-bold">David Balladares</span>
-        </a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarColor01" aria-controls="navbarColor01" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarColor01">
-          <ul class="navbar-nav ml-auto">
-            <li class="nav-item">
-              <a class="nav-link" href="index.html"><span data-i18n="nav.home">Home</span></a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="projects.html"><span data-i18n="nav.projects">Projects</span></a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="services.html"><span data-i18n="nav.services">Services</span></a>
-            </li>
-            <li class="nav-item active">
-              <a class="nav-link" href="contact.html"><span data-i18n="nav.contact">Contact</span> <span class="sr-only">(current)</span></a>
-            </li>
-          </ul>
-            <div class="lang-switcher ml-3">
-              <div class="dropdown">
-                <button class="btn btn-sm btn-outline-light dropdown-toggle" type="button" id="langDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                  <span id="currentLangLabel">🇺🇸</span>
-                </button>
-                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="langDropdown">
-                  <a class="dropdown-item lang-btn" href="#" data-lang="en">🇺🇸 English</a>
-                  <a class="dropdown-item lang-btn" href="#" data-lang="es">🇪🇸 Español</a>
-                  <a class="dropdown-item lang-btn" href="#" data-lang="it">🇮🇹 Italiano</a>
-                </div>
-              </div>
-            </div>
-        </div>
-      </div>
-    </nav>
+  <body id="top" class="is-page-view">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <!-- Page Header -->
-    <header class="page-header">
-      <div class="container">
-        <h1 data-i18n="contact.title">Get in Touch</h1>
-        <p class="lead mb-0" data-i18n="contact.subtitle">I'd love to hear from you — let's connect</p>
+    <div class="crt-overlay" aria-hidden="true">
+      <div class="crt-scanlines"></div>
+      <div class="crt-vignette"></div>
+      <div class="crt-roll"></div>
+    </div>
+
+    <header class="vhs-head">
+      <div class="vhs-brand-group">
+        <a href="index.html" class="vhs-logo" translate="no">
+          <span class="vhs-rec" aria-hidden="true"></span>
+          <span class="vhs-logo-text">David Balladares</span>
+        </a>
+        <span class="vhs-year">CH 07</span>
+        <span class="vhs-counter" id="vhsCounter" aria-hidden="true">00:00:00</span>
+      </div>
+
+      <button class="vhs-mobile-toggle" type="button" id="navToggle" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle channel navigation">Menu</button>
+
+      <div class="vhs-nav-wrap" id="navMenu">
+        <nav aria-label="Primary">
+          <ul class="vhs-nav">
+            <li><a class="hud-link" href="index.html">← <span data-i18n="nav.home">Home</span></a></li>
+            <li><a class="hud-link" href="projects.html"><span data-i18n="nav.projects">Projects</span></a></li>
+            <li><a class="hud-link" href="services.html"><span data-i18n="nav.services">Services</span></a></li>
+            <li><a class="hud-link is-active" href="contact.html" aria-current="page"><span data-i18n="nav.contact">Contact</span></a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switcher">
+          <button class="lang-toggle" type="button" id="langDropdown" aria-haspopup="true" aria-expanded="false" aria-label="Select language">
+            <span id="currentLangLabel">🇺🇸</span>
+            <span aria-hidden="true">▾</span>
+          </button>
+          <div class="lang-dropdown" id="langMenu" role="menu" aria-labelledby="langDropdown">
+            <button type="button" class="lang-btn" role="menuitem" data-lang="en">🇺🇸 English</button>
+            <button type="button" class="lang-btn" role="menuitem" data-lang="es">🇪🇸 Español</button>
+            <button type="button" class="lang-btn" role="menuitem" data-lang="it">🇮🇹 Italiano</button>
+          </div>
+        </div>
       </div>
     </header>
 
-    <!-- Contact Section -->
-    <section class="py-5">
-      <div class="container">
-        <div class="row">
+    <main id="main-content" class="page-shell">
+      <section class="page-block">
+        <h1 class="ch-heading" data-i18n="contact.title">Get in Touch</h1>
+        <p class="ch-sub" data-i18n="contact.subtitle">I'd love to hear from you — let's connect</p>
 
-          <!-- Contact Form -->
-          <div class="col-lg-7 mb-4">
-            <div class="card shadow-sm">
-              <div class="card-body p-4">
-                <h3 class="mb-4" data-i18n="contact.form.title">Send a Message</h3>
-                <form class="contact-form" action="mailto:davicho_balla@hotmail.com" method="post" enctype="text/plain">
-                  <div class="form-group">
-                    <label for="contactName" data-i18n="contact.form.name">Full Name</label>
-                    <input type="text" name="Name" class="form-control" id="contactName" data-i18n="contact.form.name.ph" data-i18n-attr="placeholder" placeholder="Your name" required>
-                  </div>
-                  <div class="form-group">
-                    <label for="contactEmail" data-i18n="contact.form.email">Email Address</label>
-                    <input type="email" name="Email" class="form-control" id="contactEmail" data-i18n="contact.form.email.ph" data-i18n-attr="placeholder" placeholder="you@example.com" required>
-                    <small class="form-text text-muted" data-i18n="contact.form.email.help">I'll never share your email with anyone else.</small>
-                  </div>
-                  <div class="form-group">
-                    <label for="contactMessage" data-i18n="contact.form.msg">Message</label>
-                    <textarea class="form-control" name="Message" id="contactMessage" rows="5" data-i18n="contact.form.msg.ph" data-i18n-attr="placeholder" placeholder="How can I help you?"></textarea>
-                  </div>
-                  <button type="submit" class="btn btn-primary btn-lg">
-                    <i class="fas fa-paper-plane mr-2"></i><span data-i18n="contact.form.btn">Send Message</span>
-                  </button>
-                </form>
+        <div class="ch-grid-2">
+          <div>
+            <h2 class="ch-section-title" data-i18n="contact.form.title">Send a Message</h2>
+            <form action="mailto:davicho_balla@hotmail.com" method="post" enctype="text/plain">
+              <div class="ch-field">
+                <label for="contactName" data-i18n="contact.form.name">Full Name</label>
+                <input type="text" name="Name" class="ch-input" id="contactName" autocomplete="name" data-i18n="contact.form.name.ph" data-i18n-attr="placeholder" placeholder="Your name…" required>
               </div>
-            </div>
+
+              <div class="ch-field">
+                <label for="contactEmail" data-i18n="contact.form.email">Email Address</label>
+                <input type="email" name="Email" class="ch-input" id="contactEmail" autocomplete="email" spellcheck="false" inputmode="email" data-i18n="contact.form.email.ph" data-i18n-attr="placeholder" placeholder="you@example.com…" aria-describedby="emailHelp" required>
+                <small class="ch-help" id="emailHelp" data-i18n="contact.form.email.help">I'll never share your email with anyone else.</small>
+              </div>
+
+              <div class="ch-field">
+                <label for="contactMessage" data-i18n="contact.form.msg">Message</label>
+                <textarea class="ch-input" name="Message" id="contactMessage" rows="5" data-i18n="contact.form.msg.ph" data-i18n-attr="placeholder" placeholder="How can I help you?…"></textarea>
+              </div>
           </div>
 
-          <!-- Contact Info Sidebar -->
-          <div class="col-lg-5 mb-4">
-            <div class="contact-info-card mb-4">
-              <h4 class="mb-4" data-i18n="contact.info.title">Contact Information</h4>
-              <div class="contact-info-item">
-                <i class="fas fa-map-marker-alt"></i>
-                <span data-i18n="contact.info.location">Based in USA & European Union</span>
-              </div>
-              <div class="contact-info-item">
-                <i class="fas fa-envelope"></i>
-                <span>davicho_balla@hotmail.com</span>
-              </div>
-              <div class="contact-info-item">
-                <i class="fas fa-globe"></i>
-                <span>davidballad.github.io/cv</span>
-              </div>
-            </div>
-
-            <div class="card shadow-sm">
-              <div class="card-body text-center p-4">
-                <h5 class="mb-3" data-i18n="contact.connect">Connect with me</h5>
-                <div class="social-links">
-                  <a href="https://github.com/davidballad" target="_blank" class="social-icon mx-2">
-                    <i class="fab fa-github fa-2x"></i>
-                    <span class="d-block mt-1" style="font-size:0.8rem;">GitHub</span>
-                  </a>
-                  <a href="https://linkedin.com/in/david-7a4481164" target="_blank" class="social-icon mx-2">
-                    <i class="fab fa-linkedin fa-2x"></i>
-                    <span class="d-block mt-1" style="font-size:0.8rem;">LinkedIn</span>
-                  </a>
-                </div>
-              </div>
-            </div>
+              <button type="submit" class="ch-btn" data-i18n="contact.form.btn">Send Message</button>
+            </form>
           </div>
 
+          <aside style="display:flex; flex-direction:column; gap:1.75rem;">
+            <div>
+              <h2 class="ch-section-title" data-i18n="contact.info.title">Contact Information</h2>
+              <ul class="ch-rows">
+                <li data-i18n="contact.info.location">Based in USA &amp; European Union</li>
+                <li><a class="hud-link" href="mailto:davicho_balla@hotmail.com" translate="no">davicho_balla@hotmail.com</a></li>
+                <li><span class="ch-rows-meta" translate="no">davidballad.github.io/cv</span></li>
+              </ul>
+            </div>
+  </main>
+
+            <div>
+              <h2 class="ch-section-title" data-i18n="contact.connect">Connect with me</h2>
+              <ul class="ch-rows">
+                <li><a class="hud-link" href="https://github.com/davidballad" target="_blank" rel="noopener noreferrer">GitHub</a><span class="ch-rows-meta" translate="no">@davidballad</span></li>
+                <li><a class="hud-link" href="https://linkedin.com/in/david-7a4481164" target="_blank" rel="noopener noreferrer">LinkedIn</a><span class="ch-rows-meta" translate="no">/in/david-7a4481164</span></li>
+              </ul>
+            </div>
+          </aside>
         </div>
-      </div>
-    </section>
+      </section>
+    </main>
 
-    <!-- Footer -->
-    <footer class="footer py-4">
-      <div class="container">
-        <div class="row align-items-center">
-          <div class="col-md-4 text-center text-md-left mb-2 mb-md-0">
-            <a href="#top" class="text-white" style="font-size:0.9rem;" data-i18n="footer.top">Back to top</a>
-          </div>
-          <div class="col-md-4 text-center mb-2 mb-md-0">
-            <div class="footer-social">
-              <a href="https://github.com/davidballad" target="_blank"><i class="fab fa-github"></i></a>
-              <a href="https://linkedin.com/in/david-7a4481164" target="_blank"><i class="fab fa-linkedin"></i></a>
-            </div>
-          </div>
-          <div class="col-md-4 text-center text-md-right">
-            <p class="mb-0" style="font-size:0.85rem;">&copy; <span class="current-year"></span> David Balladares</p>
-          </div>
-        </div>
-      </div>
-    </footer>
+    <footer class="vhs-foot" style="bottom:0; background: rgba(17,17,17,0.95); border-top: 1px solid var(--line);">
+      <span id="vhsClock" aria-label="Local time">00:00</span>
+      <button type="button" role="switch" aria-checked="false" class="vhs-bw-btn" id="bwToggle">B&amp;W <span aria-hidden="true">[OFF]</span></button>
+      <a class="hud-link" href="#top" data-i18n="footer.top">Back to top</a>
+      <span>&copy; <span class="current-year"></span> David Balladares</span>
+      <p class="footer-copy">&copy; <span class="current-year"></span> David Balladares</p>
+    </div>
+  </footer>
 
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js" integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI" crossorigin="anonymous"></script>
     <script src="index.js" charset="utf-8"></script>
     <script src="lang.js"></script>
   </body>

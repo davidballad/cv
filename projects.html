@@ -3,235 +3,145 @@
   <head>
     <meta charset="utf-8">
     <meta name="author" content="David Balladares">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#111111">
     <meta name="description" content="David Balladares - Projects & Work">
     <meta name="keywords" content="David Balladares, Projects, Cloud Engineer, AWS">
     <title>David Balladares | Projects</title>
     <link rel="shortcut icon" href="images/favicon.ico">
-    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Pixelify+Sans:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+      try { if (localStorage.getItem("bw") === "1") document.documentElement.classList.add("bw"); } catch (e) {}
+    </script>
   </head>
-  <body>
-    <!-- Navigation Bar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
-      <div class="container">
-        <a href="index.html" title="David Home Page" class="navbar-brand">
-          <img class="frontpage" width="auto" height="40px" src="images/ce-travel.jpg" alt="David's Home Page">
-          <span class="ml-2 font-weight-bold">David Balladares</span>
-        </a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarColor01" aria-controls="navbarColor01" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarColor01">
-          <ul class="navbar-nav ml-auto">
-            <li class="nav-item">
-              <a class="nav-link" href="index.html"><span data-i18n="nav.home">Home</span></a>
-            </li>
-            <li class="nav-item active">
-              <a class="nav-link" href="projects.html"><span data-i18n="nav.projects">Projects</span> <span class="sr-only">(current)</span></a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="services.html"><span data-i18n="nav.services">Services</span></a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="contact.html"><span data-i18n="nav.contact">Contact</span></a>
-            </li>
-          </ul>
-            <div class="lang-switcher ml-3">
-              <div class="dropdown">
-                <button class="btn btn-sm btn-outline-light dropdown-toggle" type="button" id="langDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                  <span id="currentLangLabel">🇺🇸</span>
-                </button>
-                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="langDropdown">
-                  <a class="dropdown-item lang-btn" href="#" data-lang="en">🇺🇸 English</a>
-                  <a class="dropdown-item lang-btn" href="#" data-lang="es">🇪🇸 Español</a>
-                  <a class="dropdown-item lang-btn" href="#" data-lang="it">🇮🇹 Italiano</a>
-                </div>
-              </div>
-            </div>
-        </div>
-      </div>
-    </nav>
+  <body id="top" class="is-page-view">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <!-- Page Header -->
-    <header class="page-header">
-      <div class="container">
-        <h1 data-i18n="projects.title">Projects</h1>
-        <p class="lead mb-0" data-i18n="projects.subtitle">A selection of academic and personal work</p>
+    <div class="crt-overlay" aria-hidden="true">
+      <div class="crt-scanlines"></div>
+      <div class="crt-vignette"></div>
+      <div class="crt-roll"></div>
+    </div>
+
+    <header class="vhs-head">
+      <div class="vhs-brand-group">
+        <a href="index.html" class="vhs-logo" translate="no">
+          <span class="vhs-rec" aria-hidden="true"></span>
+          <span class="vhs-logo-text">David Balladares</span>
+        </a>
+        <span class="vhs-year">CH 05</span>
+        <span class="vhs-counter" id="vhsCounter" aria-hidden="true">00:00:00</span>
+      </div>
+
+      <button class="vhs-mobile-toggle" type="button" id="navToggle" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle channel navigation">Menu</button>
+
+      <div class="vhs-nav-wrap" id="navMenu">
+        <nav aria-label="Primary">
+          <ul class="vhs-nav">
+            <li><a class="hud-link" href="index.html">← <span data-i18n="nav.home">Home</span></a></li>
+            <li><a class="hud-link is-active" href="projects.html" aria-current="page"><span data-i18n="nav.projects">Projects</span></a></li>
+            <li><a class="hud-link" href="services.html"><span data-i18n="nav.services">Services</span></a></li>
+            <li><a class="hud-link" href="contact.html"><span data-i18n="nav.contact">Contact</span></a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switcher">
+          <button class="lang-toggle" type="button" id="langDropdown" aria-haspopup="true" aria-expanded="false" aria-label="Select language">
+            <span id="currentLangLabel">🇺🇸</span>
+            <span aria-hidden="true">▾</span>
+          </button>
+          <div class="lang-dropdown" id="langMenu" role="menu" aria-labelledby="langDropdown">
+            <button type="button" class="lang-btn" role="menuitem" data-lang="en">🇺🇸 English</button>
+            <button type="button" class="lang-btn" role="menuitem" data-lang="es">🇪🇸 Español</button>
+            <button type="button" class="lang-btn" role="menuitem" data-lang="it">🇮🇹 Italiano</button>
+          </div>
+        </div>
       </div>
     </header>
 
-    <!-- Projects Section -->
-    <section class="py-5">
-      <div class="container">
-        <div class="row">
+    <main id="main-content" class="page-shell">
+      <section class="page-block">
+        <h1 class="ch-heading" data-i18n="projects.title">Projects</h1>
+        <p class="ch-sub" data-i18n="projects.subtitle">A selection of academic and personal work</p>
 
-          <!-- Online Exam System -->
-          <div class="col-md-6 col-lg-4 mb-4">
-            <div class="card project-card shadow-sm">
-              <div class="card-body">
-                <div class="project-icon">
-                  <i class="fas fa-file-alt"></i>
-                </div>
-                <h4 class="card-title" data-i18n="projects.exam.title">Online Exam System</h4>
-                <p class="card-text" data-i18n="projects.exam.desc">Three-tier architecture built in a team of 3 for NJIT students and instructors. Instructors create questions and exams, students take exams and review scores.</p>
-                <div class="badge-container mb-3">
-                  <span class="badge badge-primary">Full Stack</span>
-                  <span class="badge badge-primary">Three-Tier</span>
-                  <span class="badge badge-primary">Team Project</span>
-                </div>
-                <a class="btn btn-sm btn-outline-primary" href="https://github.com/davidballad/OnlineExamSystem" target="_blank">
-                  <i class="fab fa-github mr-1"></i> <span data-i18n="projects.viewgithub">View on GitHub</span>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Internship Search Engine -->
-          <div class="col-md-6 col-lg-4 mb-4">
-            <div class="card project-card shadow-sm">
-              <div class="card-body">
-                <div class="project-icon">
-                  <i class="fas fa-search"></i>
-                </div>
-                <h4 class="card-title" data-i18n="projects.intern.title">Internship Search Engine</h4>
-                <p class="card-text" data-i18n="projects.intern.desc">React application hosted on AWS S3 that extracts the most current CS and IS internship opportunities using a custom Diffbot API.</p>
-                <div class="badge-container mb-3">
-                  <span class="badge badge-primary">React</span>
-                  <span class="badge badge-primary">AWS S3</span>
-                  <span class="badge badge-primary">Diffbot API</span>
-                </div>
-                <a class="btn btn-sm btn-outline-primary" href="https://github.com/davidballad/CS-IS-Internship-Search-Engine" target="_blank">
-                  <i class="fab fa-github mr-1"></i> <span data-i18n="projects.viewgithub">View on GitHub</span>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Cloud Chatbot -->
-          <div class="col-md-6 col-lg-4 mb-4">
-            <div class="card project-card shadow-sm">
-              <div class="card-body">
-                <div class="project-icon">
-                  <i class="fas fa-robot"></i>
-                </div>
-                <h4 class="card-title" data-i18n="projects.chatbot.title">Cloud Community Chatbot</h4>
-                <p class="card-text" data-i18n="projects.chatbot.desc">Scalable AI-powered chatbot built on AWS Lambda, API Gateway, Route 53, and DynamoDB with Webex webhooks for cloud community query management.</p>
-                <div class="badge-container mb-3">
-                  <span class="badge badge-primary">AWS Lambda</span>
-                  <span class="badge badge-primary">AI</span>
-                  <span class="badge badge-primary">DynamoDB</span>
-                </div>
-                <span class="text-muted" style="font-size:0.85rem;"><i class="fas fa-lock mr-1"></i> <span data-i18n="projects.enterprise">Enterprise / Internal</span></span>
-              </div>
-            </div>
-          </div>
-
-          <!-- RAG Knowledge System -->
-          <div class="col-md-6 col-lg-4 mb-4">
-            <div class="card project-card shadow-sm">
-              <div class="card-body">
-                <div class="project-icon">
-                  <i class="fas fa-brain"></i>
-                </div>
-                <h4 class="card-title" data-i18n="projects.rag.title">RAG Knowledge System</h4>
-                <p class="card-text" data-i18n="projects.rag.desc">Self-learning knowledge system using Amazon Bedrock, S3 vector embeddings, and a feedback loop that continuously improves answer quality.</p>
-                <div class="badge-container mb-3">
-                  <span class="badge badge-primary">RAG</span>
-                  <span class="badge badge-primary">Amazon Bedrock</span>
-                  <span class="badge badge-primary">Vector Search</span>
-                </div>
-                <span class="text-muted" style="font-size:0.85rem;"><i class="fas fa-lock mr-1"></i> <span data-i18n="projects.enterprise">Enterprise / Internal</span></span>
-              </div>
-            </div>
-          </div>
-
-          <!-- AgentCore -->
-          <div class="col-md-6 col-lg-4 mb-4">
-            <div class="card project-card shadow-sm">
-              <div class="card-body">
-                <div class="project-icon">
-                  <i class="fas fa-cogs"></i>
-                </div>
-                <h4 class="card-title" data-i18n="projects.agent.title">AgentCore Applications</h4>
-                <p class="card-text" data-i18n="projects.agent.desc">AI agent applications that automate cloud support workflows and decision-making across engineering teams.</p>
-                <div class="badge-container mb-3">
-                  <span class="badge badge-primary">AgentCore</span>
-                  <span class="badge badge-primary">AI Agents</span>
-                  <span class="badge badge-primary">Automation</span>
-                </div>
-                <span class="text-muted" style="font-size:0.85rem;"><i class="fas fa-lock mr-1"></i> <span data-i18n="projects.enterprise">Enterprise / Internal</span></span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Cost Anomaly Automation -->
-          <div class="col-md-6 col-lg-4 mb-4">
-            <div class="card project-card shadow-sm">
-              <div class="card-body">
-                <div class="project-icon">
-                  <i class="fas fa-chart-line"></i>
-                </div>
-                <h4 class="card-title" data-i18n="projects.cost.title">AWS Cost Anomaly Alerting</h4>
-                <p class="card-text" data-i18n="projects.cost.desc">Automated Python solution to detect and alert AWS account owners of cost anomalies within 24 hours, integrated with Cloudability.</p>
-                <div class="badge-container mb-3">
-                  <span class="badge badge-primary">Python</span>
-                  <span class="badge badge-primary">AWS</span>
-                  <span class="badge badge-primary">Cloudability</span>
-                </div>
-                <span class="text-muted" style="font-size:0.85rem;"><i class="fas fa-lock mr-1"></i> <span data-i18n="projects.enterprise">Enterprise / Internal</span></span>
-              </div>
-            </div>
-          </div>
-
+        <div class="ch-filter-row" role="group" aria-label="Filter projects">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="ai-cloud" aria-pressed="false">AI &amp; Cloud</button>
+          <button type="button" class="filter-btn" data-filter="full-stack" aria-pressed="false">Full Stack</button>
         </div>
-      </div>
+
+        <div class="ch-grid-equal">
+          <article class="ch-box" data-category="ai-cloud">
+            <h2 data-i18n="projects.rag.title">RAG Knowledge System</h2>
+            <p data-i18n="projects.rag.desc">Self-learning knowledge system using Amazon Bedrock, S3 vector embeddings, and a feedback loop that continuously improves answer quality.</p>
+            <span class="ch-stack" translate="no">RAG / Amazon Bedrock / Vector Search</span>
+            <span class="ch-rows-meta" data-i18n="projects.enterprise">Enterprise / Internal</span>
+          </article>
+
+          <article class="ch-box" data-category="ai-cloud">
+            <h2 data-i18n="projects.agent.title">AgentCore Applications</h2>
+            <p data-i18n="projects.agent.desc">AI agent applications that automate cloud support workflows and decision-making across engineering teams.</p>
+            <span class="ch-stack" translate="no">AgentCore / AI Agents / Automation</span>
+            <span class="ch-rows-meta" data-i18n="projects.enterprise">Enterprise / Internal</span>
+          </article>
+
+          <article class="ch-box" data-category="ai-cloud">
+            <h2 data-i18n="projects.chatbot.title">Cloud Community Chatbot</h2>
+            <p data-i18n="projects.chatbot.desc">Scalable AI-powered chatbot built on AWS Lambda, API Gateway, Route 53, and DynamoDB with Webex webhooks for cloud community query management.</p>
+            <span class="ch-stack" translate="no">AWS Lambda / AI / DynamoDB</span>
+            <span class="ch-rows-meta" data-i18n="projects.enterprise">Enterprise / Internal</span>
+          </article>
+
+          <article class="ch-box" data-category="ai-cloud">
+            <h2 data-i18n="projects.cost.title">AWS Cost Anomaly Alerting</h2>
+            <p data-i18n="projects.cost.desc">Automated Python solution to detect and alert AWS account owners of cost anomalies within 24 hours, integrated with Cloudability.</p>
+            <span class="ch-stack" translate="no">Python / AWS / Cloudability</span>
+            <span class="ch-rows-meta" data-i18n="projects.enterprise">Enterprise / Internal</span>
+          </article>
+
+          <article class="ch-box" data-category="full-stack">
+            <h2 data-i18n="projects.intern.title">Internship Search Engine</h2>
+            <p data-i18n="projects.intern.desc">React application hosted on AWS S3 that extracts the most current CS and IS internship opportunities using a custom Diffbot API.</p>
+            <span class="ch-stack" translate="no">React / AWS S3 / Diffbot API</span>
+            <div>
+              <a class="ch-btn ch-btn--ghost" href="https://github.com/davidballad/CS-IS-Internship-Search-Engine" target="_blank" rel="noopener noreferrer" data-i18n="projects.viewgithub">View on GitHub</a>
+            </div>
+          </article>
+
+          <article class="ch-box" data-category="full-stack">
+            <h2 data-i18n="projects.exam.title">Online Exam System</h2>
+            <p data-i18n="projects.exam.desc">Three-tier architecture built in a team of 3 for NJIT students and instructors. Instructors create questions and exams, students take exams and review scores.</p>
+            <span class="ch-stack">Full Stack / Three-Tier / Team Project</span>
+            <div>
+              <a class="ch-btn ch-btn--ghost" href="https://github.com/davidballad/OnlineExamSystem" target="_blank" rel="noopener noreferrer" data-i18n="projects.viewgithub">View on GitHub</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page-block" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1.25rem;">
+        <div>
+          <h2 class="ch-heading" style="font-size:1.65rem;" data-i18n="projects.cta.title">Want to see more?</h2>
+          <p class="ch-sub" style="margin-bottom:0;" data-i18n="projects.cta.desc">Check out my GitHub for additional projects and code samples.</p>
+        </div>
+        <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
+          <a href="contact.html" class="ch-btn" data-i18n="projects.cta.btn">Get in Touch</a>
+          <a href="index.html" class="ch-btn ch-btn--ghost">← 3D Globe</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="vhs-foot" style="bottom:0; background: rgba(17,17,17,0.95); border-top: 1px solid var(--line);">
+      <span id="vhsClock" aria-label="Local time">00:00</span>
+      <button type="button" role="switch" aria-checked="false" class="vhs-bw-btn" id="bwToggle">B&amp;W <span aria-hidden="true">[OFF]</span></button>
+      <a class="hud-link" href="#top" data-i18n="footer.top">Back to top</a>
+      <span>&copy; <span class="current-year"></span> David Balladares</span>
     </section>
+  </main>
 
-    <!-- Connect Section -->
-    <section class="py-5 bg-light">
-      <div class="container text-center">
-        <h2 class="section-title mb-4" data-i18n="projects.cta.title">Want to see more?</h2>
-        <p class="lead mb-4" data-i18n="projects.cta.desc">Check out my GitHub for additional projects and code samples.</p>
-        <div class="social-links mb-4">
-          <a href="https://github.com/davidballad" target="_blank" class="social-icon mx-3">
-            <i class="fab fa-github fa-2x"></i>
-            <span class="d-block mt-2">GitHub</span>
-          </a>
-          <a href="https://linkedin.com/in/david-7a4481164" target="_blank" class="social-icon mx-3">
-            <i class="fab fa-linkedin fa-2x"></i>
-            <span class="d-block mt-2">LinkedIn</span>
-          </a>
-        </div>
-        <a href="contact.html" class="btn btn-primary btn-lg" data-i18n="projects.cta.btn">Get in Touch</a>
-      </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer py-4">
-      <div class="container">
-        <div class="row align-items-center">
-          <div class="col-md-4 text-center text-md-left mb-2 mb-md-0">
-            <a href="#top" class="text-white" style="font-size:0.9rem;" data-i18n="footer.top">Back to top</a>
-          </div>
-          <div class="col-md-4 text-center mb-2 mb-md-0">
-            <div class="footer-social">
-              <a href="https://github.com/davidballad" target="_blank"><i class="fab fa-github"></i></a>
-              <a href="https://linkedin.com/in/david-7a4481164" target="_blank"><i class="fab fa-linkedin"></i></a>
-            </div>
-          </div>
-          <div class="col-md-4 text-center text-md-right">
-            <p class="mb-0" style="font-size:0.85rem;">&copy; <span class="current-year"></span> David Balladares</p>
-          </div>
-        </div>
-      </div>
-    </footer>
-
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js" integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI" crossorigin="anonymous"></script>
     <script src="index.js" charset="utf-8"></script>
     <script src="lang.js"></script>
   </body>
