@@ -1,263 +1,178 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="author" content="David Balladares">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#111111">
+    <meta name="description" content="AI-Powered CRM for Small Businesses | Inventory, Purchases & Transactions | n8n Automation">
+    <meta name="keywords" content="CRM, AI CRM, Small Business CRM, Inventory Management, n8n Automation, Restaurant CRM, Retail CRM">
+    <title>David Balladares | CRM AI &amp; Automation Services</title>
+    <link rel="shortcut icon" href="images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Pixelify+Sans:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+      try { if (localStorage.getItem("bw") === "1") document.documentElement.classList.add("bw"); } catch (e) {}
+    </script>
+  </head>
+  <body id="top" class="is-page-view">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<head>
-  <meta charset="utf-8">
-  <meta name="author" content="David Balladares">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#111111">
-  <meta name="description"
-    content="AI-Powered CRM for Small Businesses | Inventory, Purchases & Transactions | n8n Automation">
-  <meta name="keywords"
-    content="CRM, AI CRM, Small Business CRM, Inventory Management, n8n Automation, Restaurant CRM, Retail CRM">
-  <title>David Balladares | CRM AI &amp; Automation Services</title>
-  <link rel="shortcut icon" href="images/favicon.ico">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Pixelify+Sans:wght@600;700&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="styles.css">
-  <script>
-    try { if (localStorage.getItem("bw") === "1") document.documentElement.classList.add("bw"); } catch (e) { }
-  </script>
-</head>
-
-<body id="top" class="is-page-view">
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <div class="crt-overlay" aria-hidden="true">
-    <div class="crt-scanlines"></div>
-    <div class="crt-vignette"></div>
-    <div class="crt-roll"></div>
-  </div>
-
-  <header class="vhs-head">
-    <div class="vhs-brand-group">
-      <a href="index.html" class="vhs-logo" translate="no">
-        <span class="vhs-rec" aria-hidden="true"></span>
-        <span class="vhs-logo-text">David Balladares</span>
-      </a>
-      <span class="vhs-year">CH 06</span>
-      <span class="vhs-counter" id="vhsCounter" aria-hidden="true">00:00:00</span>
+    <div class="crt-overlay" aria-hidden="true">
+      <div class="crt-scanlines"></div>
+      <div class="crt-vignette"></div>
+      <div class="crt-roll"></div>
     </div>
 
-    <button class="vhs-mobile-toggle" type="button" id="navToggle" aria-controls="navMenu" aria-expanded="false"
-      aria-label="Toggle channel navigation">Menu</button>
+    <header class="vhs-head">
+      <div class="vhs-brand-group">
+        <a href="index.html" class="vhs-logo" translate="no">
+          <span class="vhs-rec" aria-hidden="true"></span>
+          <span class="vhs-logo-text">David Balladares</span>
+        </a>
+        <span class="vhs-year">CH 06</span>
+        <span class="vhs-counter" id="vhsCounter" aria-hidden="true">00:00:00</span>
+      </div>
 
-    <div class="vhs-nav-wrap" id="navMenu">
-      <nav aria-label="Primary">
-        <ul class="vhs-nav">
-          <li><a class="hud-link" href="index.html">← <span data-i18n="nav.home">Home</span></a></li>
-          <li><a class="hud-link" href="projects.html"><span data-i18n="nav.projects">Projects</span></a></li>
-          <li><a class="hud-link is-active" href="services.html" aria-current="page"><span
-                data-i18n="nav.services">Services</span></a></li>
-          <li><a class="hud-link" href="contact.html"><span data-i18n="nav.contact">Contact</span></a></li>
-        </ul>
-      </nav>
+      <button class="vhs-mobile-toggle" type="button" id="navToggle" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle channel navigation">Menu</button>
 
-      <div class="lang-switcher">
-        <button class="lang-toggle" type="button" id="langDropdown" aria-haspopup="true" aria-expanded="false"
-          aria-label="Select language">
-          <span id="currentLangLabel">🇺🇸</span>
-          <span aria-hidden="true">▾</span>
-        </button>
-        <div class="lang-dropdown" id="langMenu" role="menu" aria-labelledby="langDropdown">
-          <button type="button" class="lang-btn" role="menuitem" data-lang="en">🇺🇸 English</button>
-          <button type="button" class="lang-btn" role="menuitem" data-lang="es">🇪🇸 Español</button>
-          <button type="button" class="lang-btn" role="menuitem" data-lang="it">🇮🇹 Italiano</button>
+      <div class="vhs-nav-wrap" id="navMenu">
+        <nav aria-label="Primary">
+          <ul class="vhs-nav">
+            <li><a class="hud-link" href="index.html">← <span data-i18n="nav.home">Home</span></a></li>
+            <li><a class="hud-link" href="projects.html"><span data-i18n="nav.projects">Projects</span></a></li>
+            <li><a class="hud-link is-active" href="services.html" aria-current="page"><span data-i18n="nav.services">Services</span></a></li>
+            <li><a class="hud-link" href="contact.html"><span data-i18n="nav.contact">Contact</span></a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switcher">
+          <button class="lang-toggle" type="button" id="langDropdown" aria-haspopup="true" aria-expanded="false" aria-label="Select language">
+            <span id="currentLangLabel">🇺🇸</span>
+            <span aria-hidden="true">▾</span>
+          </button>
+          <div class="lang-dropdown" id="langMenu" role="menu" aria-labelledby="langDropdown">
+            <button type="button" class="lang-btn" role="menuitem" data-lang="en">🇺🇸 English</button>
+            <button type="button" class="lang-btn" role="menuitem" data-lang="es">🇪🇸 Español</button>
+            <button type="button" class="lang-btn" role="menuitem" data-lang="it">🇮🇹 Italiano</button>
+          </div>
         </div>
       </div>
-    </div>
-  </header>
+    </header>
 
     <main id="main-content" class="page-shell">
       <section class="page-block">
-        <p class="ch-section-title" data-i18n="svc.owner">Owner of Clienta AI</p>
         <h1 class="ch-heading" data-i18n="svc.hero.title">AI-Powered Solutions for Your Business</h1>
         <p class="ch-sub" data-i18n="svc.hero.subtitle">Smart CRM, inventory management, and workflow automation built for small businesses</p>
 
-      <div class="ch-grid-2" style="margin-bottom:2.25rem;">
-        <div class="ch-prose">
-          <p class="ch-section-title" data-i18n="svc.crm.badge">CRM AI System</p>
-          <h2 style="font-size:1.45rem; margin-bottom:0.85rem;" data-i18n="svc.crm.headline">A CRM Built for
-            Restaurants, Retail &amp; Bars</h2>
-          <p data-i18n="svc.crm.intro">An AI-powered CRM designed specifically for small businesses that need to track
-            inventory, manage purchases, and handle transactions — all in one place. No bloated enterprise software,
-            just the tools you actually need.</p>
-          <p data-i18n="svc.crm.intro2">Whether you run a restaurant tracking ingredients and suppliers, a clothing
-            store managing stock and sales, or a bar handling tabs and inventory — this system adapts to your workflow
-            and uses AI to help you make smarter business decisions.</p>
-        </div>
+        <div class="ch-grid-2" style="margin-bottom:2.25rem;">
+          <div class="ch-prose">
+            <p class="ch-section-title" data-i18n="svc.crm.badge">CRM AI System</p>
+            <h2 style="font-size:1.45rem; margin-bottom:0.85rem;" data-i18n="svc.crm.headline">A CRM Built for Restaurants, Retail &amp; Bars</h2>
+            <p data-i18n="svc.crm.intro">An AI-powered CRM designed specifically for small businesses that need to track inventory, manage purchases, and handle transactions — all in one place. No bloated enterprise software, just the tools you actually need.</p>
+            <p data-i18n="svc.crm.intro2">Whether you run a restaurant tracking ingredients and suppliers, a clothing store managing stock and sales, or a bar handling tabs and inventory — this system adapts to your workflow and uses AI to help you make smarter business decisions.</p>
+          </div>
 
-        <div>
-          <h3 class="ch-section-title" data-i18n="svc.crm.features.title">What It Does</h3>
-          <ul class="ch-rows">
-            <li data-i18n="svc.crm.feat1"><strong>Inventory Tracking</strong> — Real-time stock levels, low-stock
-              alerts, and supplier management</li>
-            <li data-i18n="svc.crm.feat2"><strong>Purchase Management</strong> — Track orders, vendor invoices, costs,
-              and delivery schedules</li>
-            <li data-i18n="svc.crm.feat3"><strong>Transaction Handling</strong> — Process sales, manage tabs, generate
-              receipts, and track revenue</li>
-            <li data-i18n="svc.crm.feat4"><strong>AI Insights</strong> — Demand forecasting, spending trends, and smart
-              reorder suggestions</li>
-          </ul>
+          <div>
+            <h3 class="ch-section-title" data-i18n="svc.crm.features.title">What It Does</h3>
+            <ul class="ch-rows">
+              <li data-i18n="svc.crm.feat1"><strong>Inventory Tracking</strong> — Real-time stock levels, low-stock alerts, and supplier management</li>
+              <li data-i18n="svc.crm.feat2"><strong>Purchase Management</strong> — Track orders, vendor invoices, costs, and delivery schedules</li>
+              <li data-i18n="svc.crm.feat3"><strong>Transaction Handling</strong> — Process sales, manage tabs, generate receipts, and track revenue</li>
+              <li data-i18n="svc.crm.feat4"><strong>AI Insights</strong> — Demand forecasting, spending trends, and smart reorder suggestions</li>
+            </ul>
           </aside>
         </div>
 
         <h3 class="ch-section-title" data-i18n="svc.crm.industries.title">Built For</h3>
         <div class="ch-grid-3">
-          <article class="ch-box">
-            <h4 data-i18n="svc.crm.ind1.title">Restaurants &amp; Food</h4>
-            <p data-i18n="svc.crm.ind1.desc">Track ingredients, manage supplier orders, monitor food costs, and reduce
-              waste with AI-powered demand forecasting.</p>
-          </article>
-          <article class="ch-box">
-            <h4 data-i18n="svc.crm.ind2.title">Clothing &amp; Retail</h4>
-            <p data-i18n="svc.crm.ind2.desc">Manage product catalog, track sizes and variants, handle point-of-sale
-              transactions, and monitor sales trends across seasons.</p>
-          </article>
-          <article class="ch-box">
-            <h4 data-i18n="svc.crm.ind3.title">Bars &amp; Nightlife</h4>
-            <p data-i18n="svc.crm.ind3.desc">Track drink inventory, manage tabs and transactions, monitor pour costs,
-              and get AI alerts when stock runs low on busy nights.</p>
-          </article>
+          <article class="ch-box"><h4 data-i18n="svc.crm.ind1.title">Restaurants &amp; Food</h4><p data-i18n="svc.crm.ind1.desc">Track ingredients, manage supplier orders, monitor food costs, and reduce waste with AI-powered demand forecasting.</p></article>
+          <article class="ch-box"><h4 data-i18n="svc.crm.ind2.title">Clothing &amp; Retail</h4><p data-i18n="svc.crm.ind2.desc">Manage product catalog, track sizes and variants, handle point-of-sale transactions, and monitor sales trends across seasons.</p></article>
+          <article class="ch-box"><h4 data-i18n="svc.crm.ind3.title">Bars &amp; Nightlife</h4><p data-i18n="svc.crm.ind3.desc">Track drink inventory, manage tabs and transactions, monitor pour costs, and get AI alerts when stock runs low on busy nights.</p></article>
         </div>
-    </section>
+      </section>
 
-    <section class="page-block">
-      <div class="ch-grid-2">
-        <div class="ch-prose">
-          <p class="ch-section-title" data-i18n="svc.custom.badge">Custom Development</p>
-          <h2 style="font-size:1.45rem; margin-bottom:0.85rem;" data-i18n="svc.custom.headline">Need Something
-            Different?</h2>
-          <p data-i18n="svc.custom.intro">If your business has unique needs that go beyond the standard CRM, I also
-            build fully custom CRM solutions tailored to your specific workflow, industry, and scale.</p>
-          <p data-i18n="svc.custom.intro2">From custom dashboards and reporting to integrations with your existing tools
-            — I'll design, develop, and deploy a system that fits your business like a glove.</p>
-          <a href="contact.html" class="ch-btn" style="margin-top:0.75rem;" data-i18n="svc.custom.btn">Discuss Your
-            Project</a>
+      <section class="page-block">
+        <div class="ch-grid-2">
+          <div class="ch-prose">
+            <p class="ch-section-title" data-i18n="svc.custom.badge">Custom Development</p>
+            <h2 style="font-size:1.45rem; margin-bottom:0.85rem;" data-i18n="svc.custom.headline">Need Something Different?</h2>
+            <p data-i18n="svc.custom.intro">If your business has unique needs that go beyond the standard CRM, I also build fully custom CRM solutions tailored to your specific workflow, industry, and scale.</p>
+            <p data-i18n="svc.custom.intro2">From custom dashboards and reporting to integrations with your existing tools — I'll design, develop, and deploy a system that fits your business like a glove.</p>
+            <a href="contact.html" class="ch-btn" style="margin-top:0.75rem;" data-i18n="svc.custom.btn">Discuss Your Project</a>
+          </div>
+
+          <div class="ch-grid-equal">
+            <article class="ch-box"><h4 data-i18n="svc.custom.f1.title">Custom Dashboards</h4><p data-i18n="svc.custom.f1.desc">Real-time views designed around the metrics that matter to your business.</p></article>
+            <article class="ch-box"><h4 data-i18n="svc.custom.f2.title">Third-Party Integrations</h4><p data-i18n="svc.custom.f2.desc">Connect to payment processors, accounting software, POS systems, and more.</p></article>
+            <article class="ch-box"><h4 data-i18n="svc.custom.f3.title">Mobile-Friendly</h4><p data-i18n="svc.custom.f3.desc">Manage your business from your phone — check inventory, approve orders, view sales.</p></article>
+            <article class="ch-box"><h4 data-i18n="svc.custom.f4.title">AI-Powered Reports</h4><p data-i18n="svc.custom.f4.desc">Automated summaries, forecasts, and actionable insights delivered to you.</p></article>
+          </div>
         </div>
+      </section>
 
-        <div class="ch-grid-equal">
-          <article class="ch-box">
-            <h4 data-i18n="svc.custom.f1.title">Custom Dashboards</h4>
-            <p data-i18n="svc.custom.f1.desc">Real-time views designed around the metrics that matter to your business.
-            </p>
-          </article>
-          <article class="ch-box">
-            <h4 data-i18n="svc.custom.f2.title">Third-Party Integrations</h4>
-            <p data-i18n="svc.custom.f2.desc">Connect to payment processors, accounting software, POS systems, and more.
-            </p>
-          </article>
-          <article class="ch-box">
-            <h4 data-i18n="svc.custom.f3.title">Mobile-Friendly</h4>
-            <p data-i18n="svc.custom.f3.desc">Manage your business from your phone — check inventory, approve orders,
-              view sales.</p>
-          </article>
-          <article class="ch-box">
-            <h4 data-i18n="svc.custom.f4.title">AI-Powered Reports</h4>
-            <p data-i18n="svc.custom.f4.desc">Automated summaries, forecasts, and actionable insights delivered to you.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
+      <section class="page-block">
+        <div class="ch-grid-2" style="margin-bottom:2rem;">
+          <div class="ch-prose">
+            <p class="ch-section-title" data-i18n="svc.n8n.badge">Workflow Automation</p>
+            <h2 style="font-size:1.45rem; margin-bottom:0.85rem;" data-i18n="svc.n8n.headline">Automate Everything with n8n</h2>
+            <p data-i18n="svc.n8n.intro">Beyond the CRM, I build powerful workflow automations using <strong>n8n</strong> — an open-source automation platform. Use it standalone to connect any tools you already have, or plug it into the CRM to supercharge your operations.</p>
+            <p data-i18n="svc.n8n.intro2">Automatically send purchase orders when stock runs low, notify staff on Slack or WhatsApp when a delivery arrives, generate end-of-day reports, sync data with your accounting software — if it can be automated, I can build it.</p>
+          </div>
 
-    <section class="page-block">
-      <div class="ch-grid-2" style="margin-bottom:2rem;">
-        <div class="ch-prose">
-          <p class="ch-section-title" data-i18n="svc.n8n.badge">Workflow Automation</p>
-          <h2 style="font-size:1.45rem; margin-bottom:0.85rem;" data-i18n="svc.n8n.headline">Automate Everything with
-            n8n</h2>
-          <p data-i18n="svc.n8n.intro">Beyond the CRM, I build powerful workflow automations using <strong>n8n</strong>
-            — an open-source automation platform. Use it standalone to connect any tools you already have, or plug it
-            into the CRM to supercharge your operations.</p>
-          <p data-i18n="svc.n8n.intro2">Automatically send purchase orders when stock runs low, notify staff on Slack or
-            WhatsApp when a delivery arrives, generate end-of-day reports, sync data with your accounting software — if
-            it can be automated, I can build it.</p>
+          <div>
+            <h3 class="ch-section-title" data-i18n="svc.n8n.examples.title">What You Can Automate</h3>
+            <ul class="ch-rows">
+              <li data-i18n="svc.n8n.ex1"><i class="fas fa-check text-success mr-2" aria-hidden="true"></i>Auto-reorder from suppliers when inventory is low</li>
+              <li data-i18n="svc.n8n.ex2"><i class="fas fa-check text-success mr-2" aria-hidden="true"></i>Send WhatsApp/SMS confirmations for orders and deliveries</li>
+              <li data-i18n="svc.n8n.ex3"><i class="fas fa-check text-success mr-2" aria-hidden="true"></i>Sync transactions with QuickBooks, Xero, or Google Sheets</li>
+              <li data-i18n="svc.n8n.ex4"><i class="fas fa-check text-success mr-2" aria-hidden="true"></i>Daily/weekly AI-generated business reports via email or Slack</li>
+              <li data-i18n="svc.n8n.ex5"><i class="fas fa-check text-success mr-2" aria-hidden="true"></i>Customer follow-ups and loyalty messaging on autopilot</li>
+              <li data-i18n="svc.n8n.ex6"><i class="fas fa-check text-success mr-2" aria-hidden="true"></i>Connect your CRM to any API or third-party service</li>
+            </ul>
+          </div>
         </div>
 
+        <div class="ch-box" style="border-color: var(--brand);">
+          <h3 data-i18n="svc.combo.title">CRM + n8n = Full Autopilot</h3>
+          <p data-i18n="svc.combo.desc">Combine the CRM AI System with n8n automations for a fully connected business. Track inventory, handle transactions, and let automations take care of reorders, notifications, reports, and customer messaging — all without lifting a finger.</p>
+        </div>
+      </section>
+
+      <section class="page-block">
+        <h2 class="ch-section-title" data-i18n="svc.how.title">How It Works</h2>
+        <div class="ch-grid-4">
+          <article class="ch-box"><span class="ch-rows-meta">01</span><h3 data-i18n="svc.step1.title">Discovery Call</h3><p data-i18n="svc.step1.desc">We discuss your business, what you sell, how you track inventory, and what pain points you want solved.</p></article>
+          <article class="ch-box"><span class="ch-rows-meta">02</span><h3 data-i18n="svc.step2.title">Setup &amp; Configure</h3><p data-i18n="svc.step2.desc">I set up your CRM with your products, suppliers, and pricing. Plus any n8n automations you need.</p></article>
+          <article class="ch-box"><span class="ch-rows-meta">03</span><h3 data-i18n="svc.step3.title">Train &amp; Launch</h3><p data-i18n="svc.step3.desc">I walk you and your team through the system, make sure everyone is comfortable, and we go live.</p></article>
+          <article class="ch-box"><span class="ch-rows-meta">04</span><h3 data-i18n="svc.step4.title">Ongoing Support</h3><p data-i18n="svc.step4.desc">I monitor, optimize, and add features as your business grows. You're never on your own.</p></article>
+        </div>
+      </section>
+
+      <section class="page-block" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1.25rem;">
         <div>
-          <h3 class="ch-section-title" data-i18n="svc.n8n.examples.title">What You Can Automate</h3>
-          <ul class="ch-rows">
-            <li data-i18n="svc.n8n.ex1"><i class="fas fa-check text-success mr-2" aria-hidden="true"></i>Auto-reorder
-              from suppliers when inventory is low</li>
-            <li data-i18n="svc.n8n.ex2"><i class="fas fa-check text-success mr-2" aria-hidden="true"></i>Send
-              WhatsApp/SMS confirmations for orders and deliveries</li>
-            <li data-i18n="svc.n8n.ex3"><i class="fas fa-check text-success mr-2" aria-hidden="true"></i>Sync
-              transactions with QuickBooks, Xero, or Google Sheets</li>
-            <li data-i18n="svc.n8n.ex4"><i class="fas fa-check text-success mr-2" aria-hidden="true"></i>Daily/weekly
-              AI-generated business reports via email or Slack</li>
-            <li data-i18n="svc.n8n.ex5"><i class="fas fa-check text-success mr-2" aria-hidden="true"></i>Customer
-              follow-ups and loyalty messaging on autopilot</li>
-            <li data-i18n="svc.n8n.ex6"><i class="fas fa-check text-success mr-2" aria-hidden="true"></i>Connect your
-              CRM to any API or third-party service</li>
-          </ul>
+          <h2 class="ch-heading" style="font-size:1.65rem;" data-i18n="svc.cta.title">Ready to run your business smarter?</h2>
+          <p class="ch-sub" style="margin-bottom:0;" data-i18n="svc.cta.desc">Let's set up the right CRM and automations for your restaurant, store, or bar.</p>
         </div>
-      </div>
+        <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
+          <a href="contact.html" class="ch-btn" data-i18n="svc.cta.btn">Get Started</a>
+          <a href="index.html#about" class="ch-btn ch-btn--ghost" data-i18n="svc.cta.btn2">View My Background</a>
+        </div>
+      </section>
+    </main>
 
-      <div class="ch-box" style="border-color: var(--brand);">
-        <h3 data-i18n="svc.combo.title">CRM + n8n = Full Autopilot</h3>
-        <p data-i18n="svc.combo.desc">Combine the CRM AI System with n8n automations for a fully connected business.
-          Track inventory, handle transactions, and let automations take care of reorders, notifications, reports, and
-          customer messaging — all without lifting a finger.</p>
-      </div>
-    </section>
-
-    <section class="page-block">
-      <h2 class="ch-section-title" data-i18n="svc.how.title">How It Works</h2>
-      <div class="ch-grid-4">
-        <article class="ch-box"><span class="ch-rows-meta">01</span>
-          <h3 data-i18n="svc.step1.title">Discovery Call</h3>
-          <p data-i18n="svc.step1.desc">We discuss your business, what you sell, how you track inventory, and what pain
-            points you want solved.</p>
-        </article>
-        <article class="ch-box"><span class="ch-rows-meta">02</span>
-          <h3 data-i18n="svc.step2.title">Setup &amp; Configure</h3>
-          <p data-i18n="svc.step2.desc">I set up your CRM with your products, suppliers, and pricing. Plus any n8n
-            automations you need.</p>
-        </article>
-        <article class="ch-box"><span class="ch-rows-meta">03</span>
-          <h3 data-i18n="svc.step3.title">Train &amp; Launch</h3>
-          <p data-i18n="svc.step3.desc">I walk you and your team through the system, make sure everyone is comfortable,
-            and we go live.</p>
-        </article>
-        <article class="ch-box"><span class="ch-rows-meta">04</span>
-          <h3 data-i18n="svc.step4.title">Ongoing Support</h3>
-          <p data-i18n="svc.step4.desc">I monitor, optimize, and add features as your business grows. You're never on
-            your own.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="page-block"
-      style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1.25rem;">
-      <div>
-        <h2 class="ch-heading" style="font-size:1.65rem;" data-i18n="svc.cta.title">Ready to run your business smarter?
-        </h2>
-        <p class="ch-sub" style="margin-bottom:0;" data-i18n="svc.cta.desc">Let's set up the right CRM and automations
-          for your restaurant, store, or bar.</p>
-      </div>
-      <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
-        <a href="contact.html" class="ch-btn" data-i18n="svc.cta.btn">Get Started</a>
-        <a href="index.html#about" class="ch-btn ch-btn--ghost" data-i18n="svc.cta.btn2">View My Background</a>
-      </div>
+    <footer class="vhs-foot" style="bottom:0; background: rgba(17,17,17,0.95); border-top: 1px solid var(--line);">
+      <span id="vhsClock" aria-label="Local time">00:00</span>
+      <button type="button" role="switch" aria-checked="false" class="vhs-bw-btn" id="bwToggle">B&amp;W <span aria-hidden="true">[OFF]</span></button>
+      <a class="hud-link" href="#top" data-i18n="footer.top">Back to top</a>
+      <span>&copy; <span class="current-year"></span> David Balladares</span>
     </section>
   </main>
 
-  <footer class="vhs-foot" style="bottom:0; background: rgba(17,17,17,0.95); border-top: 1px solid var(--line);">
-    <span id="vhsClock" aria-label="Local time">00:00</span>
-    <button type="button" role="switch" aria-checked="false" class="vhs-bw-btn" id="bwToggle">B&amp;W <span
-        aria-hidden="true">[OFF]</span></button>
-    <a class="hud-link" href="#top" data-i18n="footer.top">Back to top</a>
-    <span>&copy; <span class="current-year"></span> David Balladares</span>
-    </section>
-    </main>
-
     <script src="index.js" charset="utf-8"></script>
     <script src="lang.js"></script>
-</body>
-
+  </body>
 </html>
