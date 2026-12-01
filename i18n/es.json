@@ -14,7 +14,7 @@
 
   "about.title": "Sobre Mí",
   "about.intro": "Soy egresado de <a href='https://computing.njit.edu/student-clubsorganizations' target='_blank'>NJIT</a> y <a href='https://sasn.rutgers.edu/academics-admissions/academic-departments/mathematics-computer-science' target='_blank'>Rutgers University</a> con pasión por diseñar soluciones cloud-native y aplicaciones full-stack.",
-  "about.desc": "Como Ingeniero AI DevOps Cloud en Southwest con más de 4 años de experiencia, me especializo en aplicaciones de IA agéntica, sistemas RAG y arquitecturas escalables en AWS.",
+  "about.desc": "Como Ingeniero AI Cloud DevOps en Southwest con más de 4 años de experiencia, me especializo en aplicaciones de IA agéntica, sistemas RAG y arquitecturas escalables en AWS.",
   "about.skill1": "RAG y Sistemas de Auto-Aprendizaje con Embeddings S3 Vector",
   "about.skill2": "Agentes de IA y Aplicaciones AgentCore",
   "about.skill3": "Arquitectura Cloud AWS (Bedrock, Lambda, API Gateway, DynamoDB)",
@@ -26,7 +26,7 @@
   "profile.title": "Perfil Profesional",
   "profile.education.label": "Educación:",
   "profile.role.label": "Cargo Actual:",
-  "profile.role.value": "Ingeniero AI DevOps Cloud en Southwest",
+  "profile.role.value": "Ingeniero AI Cloud DevOps en Southwest",
   "profile.spec.label": "Especialización:",
   "profile.certs.label": "Certificaciones:",
   "profile.langs.label": "Idiomas:",
